@@ -7,6 +7,7 @@ html {
 }
 
 body {
+  overflow-wrap: anywhere;
   font-family: "Montserrat";
   text-align: center;
 }
@@ -34,7 +35,7 @@ p {
 .big-heading {
   padding-top: 2%;
   font-family: "Playfair Display";
-  font-size: 10rem;
+  font-size: clamp(3rem, min(17vw, 21svh), 10rem);
   line-height: 1;
   text-align: center;
   color: #fff;
@@ -42,7 +43,7 @@ p {
 
 .handwriting-heading{
   font-family: "The Nautigal";
-  font-size: 7rem;
+  font-size: clamp(2rem, min(9vw, 13svh), 7rem);
   line-height: 1.5;
   text-align: center;
   color: #daa520; /*rosa*/
@@ -51,14 +52,15 @@ p {
 
 .section-heading {
   font-family: "Playfair Display";
-  font-size: 2rem;
+  font-size: clamp(1.35rem, 3vw, 2rem);
   line-height: 1.5;
 }
 
 /* Containers */
 
 .container-fluid{
-  padding: 7% 15%;
+  max-width: 80rem;
+  padding: clamp(2rem, 6vw, 6rem) 5%;
 }
 
 /* Sections */
@@ -76,13 +78,19 @@ p {
 .colored-section {
   background: rgba(218,165,32,0.55);
   color: #fff;
-  height: 70vh;
+  min-height: 60svh;
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(0, 1fr);
 }
 
 .colored-section-testimonials {
   color: #fff;
   background-image: linear-gradient(to bottom right, rgba(218,165,32,0.8), #fff);
-  height: 70vh;
+  min-height: 60svh;
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(0, 1fr);
 }
 
 .white-section {
@@ -92,7 +100,7 @@ p {
 /* Navigation Bar */
 
 .row_space {
-  padding-top: 3rem;
+  padding-top: clamp(1rem, 5svh, 3rem);
 }
 
 .navbar {
@@ -133,42 +141,56 @@ p {
 }
 
 /* Title Section */
-.overlay{
-  overflow: hidden;
-  height: 100vh;
-  width: 100vw;
-  background-color: rgba(0,0,0,0.5);
-
+.background-image,
+.background-image_small {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  min-height: 100vh;
+  min-height: 100svh;
+  background: linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)), url("entryImage.jpg") center / cover no-repeat;
 }
 
-.background-image{
-  background-attachment: fixed;
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: cover;
-  height: 100vh;
-  width: 100vw;
-  background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.5),  rgba(0, 0, 0, 0.5)), url("entryImage.jpg");
+.background-image_small {
+  min-height: 50vh;
+  min-height: 50svh;
+  align-items: center;
+  padding-top: 4rem;
 }
-
-.background-image_small{
-  background-attachment: fixed;
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: cover;
-  height: 50vh;
-  width: 100vw;
-  background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.5),  rgba(0, 0, 0, 0.5)), url("entryImage.jpg");
-}
-
-#title {
-  color: #fff;
-  text-align: left;
-}
-
 
 #title .container-fluid {
-  padding: 3% 15% 7%;
+  display: flex;
+  flex-direction: column;
+  padding-block: clamp(.5rem, 3svh, 3rem);
+}
+
+#title .row_space {
+  flex: 1;
+  align-items: center;
+  padding-block: 1rem;
+}
+
+#title_ .handwriting-heading {
+  font-size: clamp(4rem, min(19vw, 32svh), 16rem);
+  line-height: 1.1;
+}
+
+#title_ .container-fluid {
+  padding-block: 1rem;
+}
+
+#title_ .row_space {
+  padding-top: 0;
+}
+
+.navbar.fixed-top {
+  max-height: 100svh;
+  overflow-y: auto;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .background-image, .background-image_small {
+    background-attachment: fixed;
+  }
 }
 
 /* Title Image */
@@ -177,11 +199,11 @@ p {
   display: block;
   margin-left: auto;
   margin-right: auto;
-  width: 8%;
+  width: clamp(3rem, 8vmin, 7rem);
 }
 
 .flower-image-contact {
-  width: 60%;
+  width: min(60%, 5rem);
   height: auto;
   color: #fff;
   display: block;
@@ -206,7 +228,7 @@ p {
 }
 
 .feature-box {
-  padding: 4.5%;
+  padding: 2rem 1rem 0;
 }
 
 .icon {
@@ -220,9 +242,13 @@ p {
 
 /* Testimonial Section */
 
+#testimonial-carousel .container-fluid {
+  padding-inline: 15%;
+}
+
 .testimonial-text {
   color: #daa520;
-  font-size: 3rem;
+  font-size: clamp(1.35rem, 4vw, 3rem);
   line-height: 1.5;
 }
 
@@ -241,20 +267,50 @@ p {
 .header-pricing-section{
   font-family: "Playfair Display";
   padding-top: 2%;
-  font-size: 3rem;
-  line-height: 1.5;
+  font-size: clamp(1.65rem, 4.5vw, 3rem);
+  line-height: 1.3;
+  hyphens: auto;
 }
 
 #pricing {
-  padding: 100px;
+  max-width: 80rem;
+  margin: auto;
+  padding: clamp(2rem, 6vw, 6rem) 5%;
+}
+
+#pricing .row {
+  justify-content: center;
+  scroll-margin-top: 4.5rem;
+  margin-inline: 0;
+}
+
+#title, #pricing {
+  overflow-x: clip;
+}
+
+.description {
+  font-size: clamp(1rem, 1.6vw, 1.125rem);
+  line-height: 1.8;
+  text-align: left;
+  hyphens: auto;
+}
+
+#googleMap iframe {
+  display: block;
+  height: clamp(16rem, 55svh, 34.375rem);
 }
 
 .btn-primary {
    color: #2d9ac0;
 }
 
-.card{
-  height: 1
+.card {
+  width: 100%;
+}
+
+.card h3 {
+  font-size: clamp(1.35rem, 2.5vw, 1.75rem);
+  hyphens: auto;
 }
 
 .massage-image {
@@ -278,7 +334,9 @@ p {
 }
 
 .pricing-column {
-  padding: 3% 2%;
+  width: 100%;
+  min-width: 0;
+  padding: clamp(.75rem, 2vw, 2rem) 1.5%;
 }
 
 
@@ -310,9 +368,39 @@ p {
   margin: 20px 10px;
 }
 
-@media (max-width: 1028px) {
+@media (max-width: 767.98px) {
+  .pricing-column {
+    padding-inline: 0;
+  }
 
-  #title {
-    text-align: center;
+  #pricing .row[id] + .row {
+    margin-top: 2rem;
+  }
+
+  .flower-image-contact {
+    margin-block: 1rem;
+    width: 3rem;
+  }
+
+  .massage-image {
+    max-width: 22rem;
+  }
+
+  .card-body, .card-header, .card-footer {
+    padding: 1rem;
+  }
+}
+
+@media (orientation: landscape) and (max-height: 500px) {
+  #title .flower-image {
+    display: none;
+  }
+
+  #title .row_space {
+    padding-block: .5rem;
+  }
+
+  #title .handwriting-heading {
+    line-height: 1.1;
   }
 }
