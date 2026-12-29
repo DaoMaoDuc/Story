@@ -1,90 +1,33 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="de">
-
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Thai Massage Thao</title>
-  <link rel="icon" type="image/png" href="images/flower.png">
-
-  <!-- CSS Stylesheets -->
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
-  <link rel="stylesheet" href="css/styles.css">
+  <title>Datenschutzerklärung · Thai Massage Thảo</title>
+  <link rel="icon" href="images/flower.png">
   <link rel="stylesheet" href="css/fonts.css">
-
-  <!-- Animate On Scroll -->
-  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
-
-  <!-- Font Awesome -->
-  <script defer src="https://use.fontawesome.com/releases/v5.0.7/js/all.js"></script>
-
-  <!-- Bootstrap Scripts -->
-  <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
-  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="css/styles.css">
+  <script defer src="site.js"></script>
 </head>
-
-<body>
-
-  <section class="background-image_small" id="title_">
-
-    <div class="container-fluid">
-
-      <!-- Nav Bar -->
-
-      <nav class="navbar fixed-top navbar-expand-lg navbar-bg-color navbar-dark">
-
-        <a class="navbar-brand" href="index.html">Home</a>
-
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarTogglerDemo02" aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Menü öffnen oder schließen">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <!--
-        <div class="discount-section" id="discount">
-          <h2>Bis zum 28.2. <br>10% Rabatt auf alle Massagen</h2>
-        </div>
-         -->
-        <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
-
-          <ul class="navbar-nav ml-auto">
-
-            <li class="nav-item">
-              <a class="nav-link" href="index.html">Zurück zur Hauptseite</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="index.html#cta">Öffnungszeiten</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="index.html#cta">Kontakt</a>
-            </li>
-
-          </ul>
-
-        </div>
-
-      </nav>
-    </div>
-  </section>
-
-
-  <!-- Pricing -->
-
-  <section class="white-section" id="pricing">
-    <div>
-      <img class="flower-image" src="images/flower.png" alt="symbol-flower">
-    </div>
-    <h3 class="header-pricing-section">Datenschutzerklärung</h3>
-
-    <div class="row" id="massage_1">
-      <!--  Traditionelle Thai Massage -->
-
-
-      <div class="pricing-column align-self-stretch">
-        <div class="card" data-aos="fade-left" data-aos-duration="1000">
-          <div class="card-body">
-            <p class="description">
-
-              Warum erfassen wir diese Daten?
+<body class="inner">
+  <header>
+    <nav class="wrap" aria-label="Hauptnavigation">
+      <a class="brand" href="index.html"><img src="images/flower.png" alt="" width="44">Madam Thảo</a>
+      <button id="toggle" aria-expanded="false" aria-controls="menu" aria-label="Menü">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20M2 12h20M2 19h20"/></svg>
+      </button>
+      <div id="menu">
+        <a href="index.html#pricing">Angebote &amp; Preise</a>
+        <a href="index.html#testimonials">Gästestimmen</a>
+        <a href="index.html#cta">Kontakt</a>
+        <a class="button" data-appointment href="tel:+4915758746791"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v16H3zM7 3v4m10-4v4M3 10h18M8 15l3 3 5-5"/></svg>Termin vereinbaren</a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <article class="legal wrap">
+      <h1>Datenschutzerklärung</h1>
+      <div>Warum erfassen wir diese Daten?
               Kategorie: Immer
               Wir können Ihre Daten für folgende Zwecke verwenden:
 
@@ -200,19 +143,23 @@
 
               Einzelheiten über Google Web Fonts finden Sie unter: https://www.google.com/fonts#AboutPlace:about und weitere Informationen in den Datenschutzbestimmungen von Google: https://policies.google.com/privacy/partners?hl=de
 
-              Quelle: Datenschutz-Konfigurator von mein-datenschutzbeauftragter.de
-
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-  </section>
-  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-  <script>
-    AOS.init();
-  </script>
+              Quelle: Datenschutz-Konfigurator von mein-datenschutzbeauftragter.de</div>
+    </article>
+  </main>
+  <footer>
+    <a class="brand" href="index.html"><img src="images/flower.png" alt="" width="44">Thai Massage Thảo</a>
+    <nav aria-label="Fußzeile">
+      <a href="index.html#pricing">Angebote</a>
+      <a href="text.html">Preisliste</a>
+      <a href="index.html#cta">Kontakt</a>
+      <a href="impressum.html">Impressum</a>
+      <a href="datenschutzerklaerung.html">Datenschutz</a>
+    </nav>
+    <small>© Thai Massage Thảo · Erfurt</small>
+  </footer>
+  <nav class="quick" aria-label="Schnellzugriff">
+    <a href="tel:+4915758746791"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3H4Q2 3 3 8Q6 19 17 21Q21 22 21 19V16L16 14L14 16Q10 14 8 10L10 8Z"/></svg>Anrufen</a>
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Fischmarkt+5%2C+99084+Erfurt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22S4 14 4 9a8 8 0 1 1 16 0q0 5-8 13Z"/><circle cx="12" cy="9" r="3"/></svg>Navigation</a>
+  </nav>
 </body>
-
 </html>

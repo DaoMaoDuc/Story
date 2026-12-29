@@ -31,7 +31,6 @@ async function loadPrices() {
     });
     list.replaceChildren(...rows);
   }
-  window.AOS?.refresh();
 }
 
 loadPrices().catch(error => console.error('Preise konnten nicht geladen werden.', error));

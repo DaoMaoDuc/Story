@@ -1,411 +1,190 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="de">
-
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Thai Massage Thao</title>
-  <link rel="icon" type="image/png" href="images/flower.png">
-  <!-- CSS Stylesheets -->
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css"
-    integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
-  <link rel="stylesheet" href="css/styles.css">
+  <title>Massage am Fischmarkt in Erfurt · Thai Massage Thảo</title>
+  <link rel="icon" href="images/flower.png">
   <link rel="stylesheet" href="css/fonts.css">
-
-  <!-- Animate On Scroll -->
-  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
-
-  <!-- Font Awesome -->
-  <script defer src="https://use.fontawesome.com/releases/v5.0.7/js/all.js"></script>
-
-  <!-- Bootstrap Scripts -->
-  <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"
-    integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN"
-    crossorigin="anonymous"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"
-    integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q"
-    crossorigin="anonymous"></script>
-  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"
-    integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl"
-    crossorigin="anonymous"></script>
-
-
-
+  <link rel="stylesheet" href="css/styles.css">
+  <script defer src="site.js"></script>
   <script defer src="prices.js"></script>
 </head>
-
-<body>
-
-
-  <section class="background-image" id="title">
-    <div class="container-fluid">
-
-      <!-- Nav Bar -->
-
-      <nav class="navbar navbar-expand-lg navbar-dark">
-
-        <a class="navbar-brand" href="index.html">Home</a>
-
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarTogglerDemo02"
-          aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Menü öffnen oder schließen">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-
-        <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
-          <ul class="navbar-nav ml-auto">
-            <li class="nav-item">
-              <a class="nav-link" href="#pricing">Angebot & Preise</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#cta">Öffnungszeiten</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#cta">Kontakt</a>
-            </li>
-          </ul>
-        </div>
-      </nav>
-      <!-- Title -->
-
-      <div class="row row_space">
-        <div class="col"></div>
-        <div class="col-lg-12 ">
-          <div>
-            <img class="flower-image" data-aos="fade-down" data-aos-duration="2000" src="images/flower.png"
-              alt="symbol-flower">
-          </div>
-          <h1 class="big-heading" data-aos="fade-right" data-aos-duration="2000">Thai <br> Massage</h1>
-          <h2 class="handwriting-heading" data-aos="fade-left" data-aos-duration="2000">Bei Madam Thảo</h2>
-
-        </div>
-        <div class="col"></div>
+<body class="home">
+  <header>
+    <nav class="wrap" aria-label="Hauptnavigation">
+      <a class="brand" href="index.html"><img src="images/flower.png" alt="" width="44">Madam Thảo</a>
+      <button id="toggle" aria-expanded="false" aria-controls="menu" aria-label="Menü">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20M2 12h20M2 19h20"/></svg>
+      </button>
+      <div id="menu">
+        <a href="#pricing">Angebote &amp; Preise</a>
+        <a href="#testimonials">Gästestimmen</a>
+        <a href="#cta">Kontakt</a>
+        <a class="button" data-appointment href="tel:+4915758746791"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v16H3zM7 3v4m10-4v4M3 10h18M8 15l3 3 5-5"/></svg>Termin vereinbaren</a>
       </div>
-    </div>
-  </section>
-  <!-- Features -->
-  <!-- <section class="discount-section" id="discount">
-    <h2>Bis zum 28.2. <br>10% Rabatt auf alle Massagen</h2>
-  </section>-->
-
-  <section class="colored-section" id="features">
-
-    <div class="container-fluid">
-      <h2 class="section-heading">Wenn Körper, Geist und Seele im Einklang sind, <br> ist Glück das natürliche Ergebnis.
-      </h2>
-      <div class="row">
-
-        <div class="feature-box col-md-4">
-          <i class="icon fas fa-bullseye fa-4x"></i>
-          <h3 class="feature-title">Körper</h3>
-          <h5>"Der Körper ist kostbar.</h5>
-          <h5>Er ist das Medium zum Erwachen.</h5>
-          <h5>Behandle ihn mit Sorgfalt."</h5>
-        </div>
-
-        <div class="feature-box col-md-4">
-          <i class="icon fas fa-balance-scale fa-4x"></i>
-          <h3 class="feature-title">Gleichgewicht</h3>
-          <h5>"Das Leben ist ein</h5>
-          <h5>Gleichgewicht</h5>
-          <h5>zwischen Festhalten und Loslassen."</h5>
-        </div>
-
-        <div class="feature-box col-md-4">
-          <i class="icon fas fa-heart fa-4x"></i>
-          <h3 class="feature-title">Seele</h3>
-          <h5>"Deine Seele</h5>
-          <h5>ist das Licht, das</h5>
-          <h5>dich erdet."</h5>
+    </nav>
+  </header>
+  <main>
+    <section id="title">
+      <div class="wrap">
+        <p class="label">Fischmarkt · Erfurt</p>
+        <h1><span class="headline">Thai Massage</span> <span class="signature">bei Madam Thảo</span></h1>
+        <p>Entspannung im Herzen Erfurts</p>
+        <div class="actions">
+          <a class="button" data-appointment href="tel:+4915758746791"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v16H3zM7 3v4m10-4v4M3 10h18M8 15l3 3 5-5"/></svg>Termin vereinbaren</a>
+          <a class="button outline" href="#pricing">Preise ansehen</a>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- Pricing -->
-
-  <section class="white-section" id="pricing">
-    <div>
-      <img class="flower-image" src="images/flower.png" alt="symbol-flower">
-    </div>
-    <h3 class="header-pricing-section">Finde deine innere Harmonie</h3>
-
-    <div class="row">
-
-      <!--  Traditionelle Thai Massage -->
-      <div class="pricing-column col-md-6 d-flex align-self-stretch">
-        <div class="card" data-aos="fade-right" data-aos-duration="1000">
-          <div class="card-header">
-            <h3>Traditionelle Thai Massage</h3>
-          </div>
-          <div class="card-body">
-            <img class="massage-image" src="images/m1.jpg" alt="massage-profile">
-            <p>GANZHEITLICHES WOHLBEFINDEN</p>
-            <p>FÖRDERT BLUTZIRKULATION</p>
-            <p>GANZKÖRPER-MASSAGE</p>
-          </div>
-          <div class="card-footer bg-transparent">
-            <ul class="price-list" data-service="traditionelle-thai-massage">
-              <li>Preise auf Anfrage</li>
-            </ul>
-            <a href="text.html#massage_1" style="text-decoration: none;">
-              <button class="btn btn-lg btn-block btn-warning" type="button">Details</button>
-            </a>
-          </div>
-        </div>
+    </section>
+    <section class="values wrap" aria-label="Körper, Geist und Seele">
+      <div>
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 41C6 38 4 24 4 17q20 2 20 24Zm0 0q0-22 20-24 0 21-20 24ZM15 20Q16 12 24 5q8 7 9 15M24 16v13"/></svg>
+        <h2>Körper</h2><p>Spüre, wie die Muskeln loslassen.</p>
       </div>
-
-      <!--  Druck-Punkt-Massage -->
-      <div class="pricing-column col-md-6 d-flex align-self-stretch">
-        <div class="card" data-aos="fade-left" data-aos-duration="1000">
-          <div class="card-header">
-            <h3>Druck-Punkt-Massage</h3>
-          </div>
-          <div class="card-body">
-            <img class="massage-image" src="images/m7.jpg" alt="massage-profile">
-            <p>LOCKERUNG VON SEHNEN, BÄNDER & FASZIEN</p>
-            <p>LÖSEN VON LOKALEN SCHMERZEN</p>
-            <p>ENTSPANNUNG TIEFER MUSKELN</p>
-          </div>
-          <div class="card-footer bg-transparent">
-            <ul class="price-list" data-service="druckpunktmassage">
-              <li>Preise auf Anfrage</li>
-            </ul>
-            <a href="text.html#massage_2" style="text-decoration: none;">
-              <button class="btn btn-lg btn-block btn-warning" type="button">Details</button>
-            </a>
-          </div>
-        </div>
+      <div>
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 28h40M10 34h28M17 40h14M13 28a11 11 0 0 1 22 0M24 5v6M8 12l5 5m27-5-5 5"/></svg>
+        <h2>Geist</h2><p>Lass den Alltag für einen Moment ruhen.</p>
       </div>
-    </div>
-
-
-    <div class="row">
-      <!--  Hot-Stone-Massage -->
-      <div class="pricing-column col-md-6 d-flex align-self-stretch">
-        <div class="card" data-aos="fade-right" data-aos-duration="1000">
-          <div class="card-header">
+      <div>
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 42 32 17M13 36Q5 14 40 7q-2 34-27 29ZM21 28V18m0 10h10"/></svg>
+        <h2>Seele</h2><p>Nimm dir Zeit für dich.</p>
+      </div>
+    </section>
+    <section id="pricing" class="wrap">
+      <p class="label">Unsere Massagen</p>
+      <h2>Angebote &amp; Preise</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="images/m1.jpg" alt="" loading="lazy">
+          <div class="content">
+            <h3>Traditionelle Thai-Massage</h3>
+            <p>Eine Ganzkörpermassage mit sanftem Druck und Dehnungen.</p>
+            <ul class="price-list" data-service="traditionelle-thai-massage"><li>Preise auf Anfrage</li></ul>
+            <details>
+              <summary>Mehr erfahren</summary>
+              <p>Im Mittelpunkt dieser Massage steht das ganzheitliche Wohlbefinden von Körper und Geist. Schrittweise von den Füßen über den Rücken bis zum Nacken; von den Armen bis zu den Händen und vom Bauch bis zur Taille, werden Muskeln massiert, Sehnen und Faszien gelockert. Damit wird die Blutzirkulation gefördert, die Körperwahrnehmung gestärkt und die Entspannung der Muskeln erreicht, um so den inneren Energiefluss von Blockaden zu befreien.</p>
+            </details>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/m7.jpg" alt="" loading="lazy">
+          <div class="content">
+            <h3>Druckpunktmassage</h3>
+            <p>Gezielter Druck auf einzelne Punkte der Muskulatur.</p>
+            <ul class="price-list" data-service="druckpunktmassage"><li>Preise auf Anfrage</li></ul>
+            <details>
+              <summary>Mehr erfahren</summary>
+              <p>Bei der Druckpunktmassage wird durch gezielte Anwendung von Druck auf Behandlungspunkten lokal begrenzte Schmerzen gelindert, Blockaden in tiefer liegenden Muskelschichten gelöst und Sehnen, Bänder & Faszien gelockert. Nach wenigen Behandlungen können mit den Beschwerden einhergehende Bewegungseinschränkungen und Schmerzen nahezu behoben werden.</p>
+            </details>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/m5.jpg" alt="" loading="lazy">
+          <div class="content">
             <h3>Hot-Stone-Massage</h3>
+            <p>Warme Vulkansteine und ruhige, fließende Massagegriffe.</p>
+            <ul class="price-list" data-service="hot-stone-massage"><li>Preise auf Anfrage</li></ul>
+            <details>
+              <summary>Mehr erfahren</summary>
+              <p>Die Hot-Stone-Massage ist eine uralte Heiltechnik zur Linderung von Muskelkater und Verspannungen. Vor Beginn der Massage werden wohltemperierten Vulkansteine auf betroffene Körperregionen gelegt, was die Durchblutung fördert und damit die Sauerstoffversorgung der Muskeln verbessert. Die Kombination aus wohltuender Wärmeübertragung und Massage löst die Blockaden, unterstützt die absolute Entspannung und die Regeneration von Körper und Geist.</p>
+            </details>
           </div>
-          <div class="card-body">
-            <img class="massage-image" src="images/m5.jpg" alt="massage-profile">
-            <p>WOHLTUEND WÄRME VON VULKANSTEINE</p>
-            <p>REGENARATION VON KÖRPER & GEIST</p>
-            <p>LÖSEN VON BLOCKADEN</p>
+        </article>
+        <article class="card">
+          <img src="images/m4.jpg" alt="" loading="lazy">
+          <div class="content">
+            <h3>Aroma-Wohlfühl-Massage</h3>
+            <p>Sanfte Streichbewegungen mit duftenden ätherischen Ölen.</p>
+            <ul class="price-list" data-service="aroma-wohlfuehl-massage"><li>Preise auf Anfrage</li></ul>
+            <details>
+              <summary>Mehr erfahren</summary>
+              <p>Wohlriechende ätherischer Öle werden mit sanften rhythmischen Fließbewegungen auf der Haut einmassiert. Die stimulierende und zugleich entspannende Wirkung der Düfte auf den Geruchssinn und auf der Haut, befreit den Geist und enstpannt den Körper. Denn Harmonie ist der Schlüssel zur Erholung und Regeneration.</p>
+            </details>
           </div>
-          <div class="card-footer bg-transparent">
-            <ul class="price-list" data-service="hot-stone-massage">
-              <li>Preise auf Anfrage</li>
-            </ul>
-            <a href="text.html#massage_3" style="text-decoration: none;">
-              <button class="btn btn-lg btn-block btn-warning" type="button">Details</button>
-            </a>
+        </article>
+        <article class="card">
+          <img src="images/m3.jpg" alt="" loading="lazy">
+          <div class="content">
+            <h3>Gesichtsmassage</h3>
+            <p>Sanfte Griffe für Stirn, Wangen und Kiefer.</p>
+            <ul class="price-list" data-service="gesichtsmassage"><li>Preise auf Anfrage</li></ul>
+            <details>
+              <summary>Mehr erfahren</summary>
+              <p>Der Mensch hat bis zu 43 Gesichtsmuskeln, die täglich im Dauereinsatz sind, ohne dass sie die entsprechende Erholung bekommen. Eine Gesichtsmassage fördert die Durchblutung und stimuliert den Stoffwechsel der Haut und damit auch der Hautzustand</p>
+            </details>
           </div>
-        </div>
-      </div>
-
-      <!--  Aroma-Wohlfühl-Massage -->
-      <div class="pricing-column col-md-6 d-flex align-self-stretch">
-        <div class="card" data-aos="fade-left" data-aos-duration="1000">
-          <div class="card-header">
-            <h3>Aroma-Wohlfühl-Massage</h3>
+        </article>
+        <article class="card">
+          <img src="images/m6.jpg" alt="" loading="lazy">
+          <div class="content">
+            <h3>Fußreflexzonenmassage</h3>
+            <p>Die Fußsohlen stehen im Mittelpunkt dieser Massage.</p>
+            <ul class="price-list" data-service="fussreflexzonenmassage"><li>Preise auf Anfrage</li></ul>
+            <details>
+              <summary>Mehr erfahren</summary>
+              <p>Bestimmte Zonen der Fußsohle (Reflexzonen) stehen in einer Wechselbeziehung mit anderen Organen des Körpers. Durch manuelle Massage dieser Reflexzonen am Fuß gelingt es den natürlich Energiefluss im gesamten Körper wiederherzustellen. Denn mit der Entspannung des Fußes die Entspannung von Körper und Geist einher.</p>
+            </details>
           </div>
-          <div class="card-body">
-            <img class="massage-image" src="images/m4.jpg" alt="massage-profile">
-            <p>WOHLRIECHENDE ÄTHERISCHER ÖLE</p>
-            <p>ENTSPANNUNG VON KÖRPER & GEIST</p>
-            <p>ABBAU VON STRESS</p>
-          </div>
-          <div class="card-footer bg-transparent">
-            <ul class="price-list" data-service="aroma-wohlfuehl-massage">
-              <li>Preise auf Anfrage</li>
-            </ul>
-            <a href="text.html#massage_4" style="text-decoration: none;">
-              <button class="btn btn-lg btn-block btn-warning" type="button">Details</button>
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="row">
-      <!-- Gesichts-Massage -->
-      <div class="pricing-column col-md-6 d-flex align-self-stretch">
-        <div class="card" data-aos="fade-right" data-aos-duration="1000">
-          <div class="card-header">
-            <h3>Gesichts-Massage</h3>
-          </div>
-          <div class="card-body">
-            <img class="massage-image" src="images/m3.jpg" alt="massage-profile">
-            <p>WIEDERHERSTELLUNG DES ENERGIEFLUSSES</p>
-            <p>MASSAGE GEGEN STRESS & FALTEN</p>
-            <p>FÜR GESUNDE HAUT</p>
-          </div>
-          <div class="card-footer bg-transparent">
-            <ul class="price-list" data-service="gesichtsmassage">
-              <li>Preise auf Anfrage</li>
-            </ul>
-            <a href="text.html#massage_5" style="text-decoration: none;">
-              <button class="btn btn-lg btn-block btn-warning" type="button">Details</button>
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Fuß-Reflexzonen-Massage -->
-      <div class="pricing-column col-md-6 d-flex align-self-stretch">
-        <div class="card" data-aos="fade-left" data-aos-duration="1000">
-          <div class="card-header">
-            <h3>Fuß-Reflexzonen-Massage</h3>
-          </div>
-          <div class="card-body">
-            <img class="massage-image" src="images/m6.jpg" alt="massage-profile">
-            <p>Massage der Relexzonen des Fußes</p>
-            <p>Relexzonen repräsentieren andere Körperbereiche</p>
-            <p>Entlastung von Fuß und Körper</p>
-          </div>
-          <div class="card-footer bg-transparent">
-            <ul class="price-list" data-service="fussreflexzonenmassage">
-              <li>Preise auf Anfrage</li>
-            </ul>
-            <a href="text.html#massage_6" style="text-decoration: none;">
-
-              <button class="btn btn-lg btn-block btn-warning" type="button">Details</button>
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="row">
-      <!-- Kopf-Nacken-Schulter-Massage -->
-      <div class="pricing-column col-md-6 d-flex align-self-stretch">
-        <div class="card" data-aos="fade-up" data-aos-duration="1000">
-          <div class="card-header">
+        </article>
+        <article class="card">
+          <img src="images/m2.jpg" alt="" loading="lazy">
+          <div class="content">
             <h3>Kopf-Nacken-Schulter-Massage</h3>
+            <p>Eine Auszeit für Kopf, Nacken und Schultern.</p>
+            <ul class="price-list" data-service="kopf-nacken-schulter-massage"><li>Preise auf Anfrage</li></ul>
+            <details>
+              <summary>Mehr erfahren</summary>
+              <p>Mit Hilfe von speziellen Massage-Druck-Techniken in Beschwerdezonen im Kopf-Nacken-Schulter-Bereich werden Blockaden schnell gelöst. Insbesondere sanfte Handgriffe und zirkulierende Fingerbewegungen am Kopf regt die Durchblutung an und entspannt dadurch die Kopfmuskulatur. Dies hilft vor allem gegen Kopfschmerzen.</p>
+            </details>
           </div>
-          <div class="card-body">
-            <img class="massage-image" src="images/m2.jpg" alt="massage-profile">
-            <p>LÖST NACKEN-SCHULTER-VERSPANNUNGEN</p>
-            <p>LINDERUNG VON KOPFSCHMERZEN</p>
-            <p>TIEFE ENTSPANNUNG</p>
-          </div>
-          <div class="card-footer bg-transparent">
-            <ul class="price-list" data-service="kopf-nacken-schulter-massage">
-              <li>Preise auf Anfrage</li>
-            </ul>
-            <a href="text.html#massage_7">
-              <button class="btn btn-lg btn-block btn-warning" type="button">Details</button>
-            </a>
-          </div>
+        </article>
+      </div>
+    </section>
+    <section id="testimonials">
+      <h2>Gästestimmen</h2>
+      <div class="wrap quotes">
+        <figure>
+          <blockquote>Ich kam mit unglaublichen Rückenschmerzen, die nach einer Massage verschwanden.</blockquote>
+          <figcaption>Melanie Voß</figcaption>
+        </figure>
+        <figure>
+          <blockquote>Nach einem stressigen Arbeitstag, tut mir eine Hot-Stone-Massage so gut, um einfach zu entspannen. Danke Madam Thao.</blockquote>
+          <figcaption>Staffanie Mauer</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section id="cta" class="wrap">
+      <div>
+        <p class="label">Am Fischmarkt</p>
+        <h2>Kontakt &amp; Anfahrt</h2>
+        <p>Fischmarkt 5 · Ratskeller-Passage<br>99084 Erfurt</p>
+        <h3>Öffnungszeiten</h3>
+        <p>Montag bis Samstag · 8.30 – 20.30 Uhr<br>Sonntags und an Feiertagen nach Vereinbarung</p>
+        <p><a href="tel:+4915758746791">0157 587 467 91</a><br>
+          <a href="mailto:thai.massage.thao@gmail.com">thai.massage.thao@gmail.com</a></p>
+        <div class="actions">
+          <a class="button" href="tel:+4915758746791"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3H4Q2 3 3 8Q6 19 17 21Q21 22 21 19V16L16 14L14 16Q10 14 8 10L10 8Z"/></svg>Jetzt anrufen</a>
+          <a class="button outline" href="https://www.google.com/maps/dir/?api=1&amp;destination=Fischmarkt+5%2C+99084+Erfurt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22S4 14 4 9a8 8 0 1 1 16 0q0 5-8 13Z"/><circle cx="12" cy="9" r="3"/></svg>Route starten</a>
         </div>
       </div>
-
-    </div>
-  </section>
-
-
-
-  <!-- Testimonials -->
-
-  <section class="colored-section-testimonials" id="testimonials">
-
-    <div id="testimonial-carousel" class="carousel slide" data-ride="false">
-      <div class="carousel-inner">
-
-        <div class="carousel-item active container-fluid">
-          <h2 class="testimonial-text">Ich kam mit unglaublichen Rückenschmerzen, die nach einer Massage verschwanden.
-          </h2>
-          <!-- <img class="testimonial-image" src="images/angela.png" alt="lady-profile">-->
-          <em class="testimonial-customer">Melanie Voß</em>
-        </div>
-
-        <div class="carousel-item container-fluid">
-          <h2 class="testimonial-text">Nach einem stressigen Arbeitstag, tut mir eine Hot-Stone-Massage so gut, um
-            einfach zu entspannen. Danke Madam Thao.</h2>
-          <!-- <img class="testimonial-image" src="images/lady-img.jpg" alt="lady-profile">-->
-          <em class="testimonial-customer">Staffanie Mauer</em>
-        </div>
-
-      </div>
-      <a class="carousel-control-prev" href="#testimonial-carousel" role="button" data-slide="prev">
-        <span class="carousel-control-prev-icon"></span>
-      </a>
-      <a class="carousel-control-next" href="#testimonial-carousel" role="button" data-slide="next">
-        <span class="carousel-control-next-icon"></span>
-      </a>
-    </div>
-  </section>
-
-  <!-- Call to Action -->
-
-  <section class="white-section" id="cta">
-    <div class="container-fluid">
-      <div class="row">
-
-        <!-- Öffnungszeiten -->
-        <div class="col-lg-5 col-md-6">
-          <div class="card">
-            <div class="card-body">
-              <h3>Öffnungszeiten</h3>
-              <p>Montag - Samstag</p>
-              <p>8.30 - 20.30 Uhr</p>
-              <p>Termine auch am Sonntag und an Feiertagen <br>nach Vereinbarung</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-lg-2 d-flex d-md-none d-lg-flex align-self-stretch">
-          <img class="flower-image-contact" src="images/flower.png" alt="symbol-flower">
-        </div>
-
-        <!-- Adresse -->
-        <div class="col-lg-5 col-md-6">
-          <div class="card">
-            <div class="card-body">
-              <h3>Kontakt</h3>
-              <p>Fischmarkt 5 <br> Ratskeller-Passage <br> 99084 Erfurt</p>
-              <a href="tel:015758746791">Tel.: 0157 587 467 91</a>
-              <br><br>
-              <a href="mailto: thai.massage.thao@gmail.com">thai.massage.thao@gmail.com</a>
-            </div>
-          </div>
-        </div>
-
-
-      </div>
-    </div>
-  </section>
-
-  <!-- Google Maps -->
-  <section id="googleMap">
-    <iframe
-      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2512.09229812615!2d11.026060115885487!3d50.97748455712966!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47a47295dbec4b9b%3A0xce127039176b9bb0!2sFischmarkt%205%2C%2099084%20Erfurt!5e0!3m2!1sen!2sde!4v1640795750324!5m2!1sen!2sde"
-      title="Standort am Fischmarkt in Erfurt" width="100%" height="550" style="border:0;" allowfullscreen="true"
-      loading="lazy"></iframe>
-  </section>
-
-  <!-- Footer -->
-
-  <footer class="white-section" id="footer">
-    <div class="container-fluid">
-      <i class="social-icon fab fa-facebook-f"></i>
-      <i class="social-icon fab fa-twitter"></i>
-      <i class="social-icon fab fa-instagram"></i>
-      <i class="social-icon fas fa-envelope"></i>
-      <p>© Copyright 2021 Dr. Do, all rights reserved.</p>
-      <li class="nav-item">
-        <a class="nav-link-impressum" href="impressum.html">Impressum</a>
-      </li>
-      <li class="nav-item">
-        <a class="nav-link-impressum" href="datenschutzerklaerung.html">Datenschutzerklärung</a>
-      </li>
-    </div>
+      <iframe id="googleMap" title="Standort am Fischmarkt in Erfurt" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2512.09229812615!2d11.026060115885487!3d50.97748455712966!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47a47295dbec4b9b%3A0xce127039176b9bb0!2sFischmarkt%205%2C%2099084%20Erfurt!5e0!3m2!1sen!2sde!4v1640795750324!5m2!1sen!2sde" allowfullscreen loading="lazy"></iframe>
+    </section>
+  </main>
+  <footer>
+    <a class="brand" href="index.html"><img src="images/flower.png" alt="" width="44">Thai Massage Thảo</a>
+    <nav aria-label="Fußzeile">
+      <a href="#pricing">Angebote</a>
+      <a href="text.html">Preisliste</a>
+      <a href="#cta">Kontakt</a>
+      <a href="impressum.html">Impressum</a>
+      <a href="datenschutzerklaerung.html">Datenschutz</a>
+    </nav>
+    <small>© Thai Massage Thảo · Erfurt</small>
   </footer>
-
-  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-  <script>
-    AOS.init();
-  </script>
+  <nav class="quick" aria-label="Schnellzugriff">
+    <a href="tel:+4915758746791"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3H4Q2 3 3 8Q6 19 17 21Q21 22 21 19V16L16 14L14 16Q10 14 8 10L10 8Z"/></svg>Anrufen</a>
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Fischmarkt+5%2C+99084+Erfurt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22S4 14 4 9a8 8 0 1 1 16 0q0 5-8 13Z"/><circle cx="12" cy="9" r="3"/></svg>Navigation</a>
+  </nav>
 </body>
-
 </html>
