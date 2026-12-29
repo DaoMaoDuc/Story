@@ -283,12 +283,20 @@ p {
 
 
 .price-list {
-  font-size:18px;
-  margin-top: 1rem;
-  text-decoration-line: underline;
-  text-underline-offset: 0.8rem;
-  text-decoration-color: #D3D3D3;
-  word-spacing: 10rem;
+  list-style: none;
+  padding: 0;
+  max-width: 26rem;
+  margin: 1rem auto;
+  color: #8f8f8f;
+  font-size: 18px;
+}
+
+.price-list li {
+  display: flex;
+  justify-content: space-between;
+  line-height: 1.5;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #d3d3d3;
 }
 
 /* CTA Section */
@@ -300,24 +308,6 @@ p {
 
 .social-icon {
   margin: 20px 10px;
-}
-
-@media (max-width: 991px) {
-  .price-list {
-    word-spacing: 5rem;
-  }
-}
-
-@media (max-width: 861px) {
-  .price-list {
-    word-spacing: 4rem;
-  }
-}
-
-@media (max-width: 792px) {
-  .price-list {
-    word-spacing: 3rem;
-  }
 }
 
 @media (max-width: 1028px) {
