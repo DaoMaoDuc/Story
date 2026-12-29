@@ -5,30 +5,41 @@ on:
   - workflow_dispatch
 
 jobs:
-  deploy-now:
+  retrieve-project:
     runs-on: ubuntu-latest
+    outputs:
+      deployment-enabled: ${{ fromJson(steps.project.outputs.info).deployment-enabled }}
+      branch-id: ${{ fromJson(steps.project.outputs.info).branch-id }}
     steps:
       - name: Fetch project data
-        uses: ionos-deploy-now/retrieve-project-info-action@v1
+        uses: ionos-deploy-now/project-action@v1
         id: project
         with:
           api-key: ${{ secrets.IONOS_API_KEY }}
-          project: ${{ secrets.IONOS_PROJECT_ID }}
           service-host: api-eu.ionos.space
-      - name: checkout
-        if: ${{ steps.project.outputs.deployment-enabled == 'true' }}
-        uses: actions/checkout@v2
-        with:
-          submodules: 'recursive'
-      - name: Deploy build
-        if: ${{ steps.project.outputs.deployment-enabled == 'true' }}
-        uses: ionos-deploy-now/deploy-to-ionos-action@v1
+          project-id: ${{ secrets.IONOS_PROJECT_ID }}
+          action: retrieve-info
+
+  build:
+    needs: retrieve-project
+    if: ${{ needs.retrieve-project.outputs.deployment-enabled == 'true' }}
+    uses: ./.github/workflows/deploy-now-build.yaml
+    with:
+      site-url: https://IONOS_DEPLOY_NOW_SITE_URL
+      branch-id: ${{ needs.retrieve-project.outputs.branch-id }}
+    secrets: inherit
+
+  deploy:
+    needs:
+      - retrieve-project
+      - build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Dispatch deployment(s)
+        uses: ionos-deploy-now/project-action@v1
         with:
           api-key: ${{ secrets.IONOS_API_KEY }}
-          bootstrap-deploy: ${{ steps.project.outputs.bootstrap-deploy }}
-          branch-id: ${{ steps.project.outputs.branch-id }}
-          dist-folder: ./
-          project: ${{ secrets.IONOS_PROJECT_ID }}
-          remote-host: ${{ steps.project.outputs.remote-host }}
           service-host: api-eu.ionos.space
-          storage-quota: ${{ steps.project.outputs.storage-quota }}
+          project-id: ${{ secrets.IONOS_PROJECT_ID }}
+          branch-id: ${{ needs.retrieve-project.outputs.branch-id }}
+          action: dispatch-deployments
